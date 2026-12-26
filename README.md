@@ -1,16 +1,18 @@
-\<div align="center">
+<div align="center">
 
 # COMPUTER VISION
 
 ### Teaching Machines to See and Understand the Visual World
 
-\<p>   \<img src="[https://img.shields.io/badge/COURSE-Computer%20Vision-0077B6?style=for-the-badge](https://img.shields.io/badge/COURSE-Computer%20Vision-0077B6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/COURSE%20CODE-ITA0514-023E8A?style=for-the-badge](https://img.shields.io/badge/COURSE%20CODE-ITA0514-023E8A?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/COURSE-Computer%20Vision-0077B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COURSE%20CODE-ITA0514-023E8A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge" />
+</p>
 
 *Exploring image processing, visual computing and computer-based image understanding.*
 
-\</div>
-
----
+</div>
 
 ## 01. Course Information
 
@@ -43,17 +45,11 @@ The practical work focuses on understanding how digital images are represented, 
 
 ## 04. Technologies & Tools
 
-\<div align="center">
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat\&logo=opencv\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white](https://img.shields.io/badge/PyCharm-000000?style=flat\&logo=pycharm\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)" />
-\</p>
-
-\</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ## 05. Repository Structure
 
@@ -130,10 +126,6 @@ B.Tech Artificial Intelligence and Machine Learning student interested in Comput
 
 ---
 
-\<div align="center">
+### From Pixels to Perception.
 
-**From Pixels to Perception.**
-
-Computer Vision | Academic Portfolio
-
-\</div>
+*Computer Vision | Academic Portfolio*
